@@ -1,0 +1,2 @@
+cd "c:\tes flutter\project flutter\my_project"
+mkdir assets
